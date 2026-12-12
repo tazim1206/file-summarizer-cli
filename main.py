@@ -38,7 +38,7 @@ def read_file(
 
     t1 = time.time()
 
-    client = genai.Client(http_options=types.HttpOptions(timeout=30_000))
+    client = genai.Client(http_options=types.HttpOptions(timeout=50_000))
 
     with console.status("Working on it..."):
         for attempts in range(3):
